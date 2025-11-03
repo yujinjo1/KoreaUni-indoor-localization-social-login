@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "274389789841",
+    "project_id": "korea-3c0d3",
+    "storage_bucket": "korea-3c0d3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:274389789841:android:e054d40d0b3c207e07e330",
+        "android_client_info": {
+          "package_name": "com.example.korea"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "274389789841-pq43b4vfti12hdtcfvm7rt6e83udg740.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.korea",
+            "certificate_hash": "ff79230b8778f5fa0ba7e5393e79518199b847ba"
+          }
+        },
+        {
+          "client_id": "274389789841-vso1ma4o0usjeb49jsegeoofiqo0ge0n.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtDnkbfwtEDZDHEX5_tqtLC6m_sRSDfb0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "274389789841-vso1ma4o0usjeb49jsegeoofiqo0ge0n.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
